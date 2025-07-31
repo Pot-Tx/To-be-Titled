@@ -1,0 +1,9 @@
+{
+    "parent": "block/oven_bottom",
+    "textures": {
+        "particle": "blocks/clay",
+        "front": "blocks/clay_oven_lit",
+        "side": "blocks/clay",
+        "overlay": "blocks/oven_overlay_1"
+    }
+}

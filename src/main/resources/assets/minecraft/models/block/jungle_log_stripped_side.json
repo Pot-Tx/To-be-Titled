@@ -1,0 +1,7 @@
+{
+  "parent": "block/stripped_log_side",
+  "textures": {
+    "side": "blocks/stripped_jungle_log",
+    "end": "blocks/log_jungle_top"
+  }
+}

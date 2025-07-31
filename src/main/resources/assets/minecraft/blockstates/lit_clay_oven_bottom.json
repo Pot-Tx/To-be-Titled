@@ -1,0 +1,28 @@
+{
+    "variants": {
+        "facing=north,fuel_level=0": { "model": "clay_oven_bottom_0_lit" },
+        "facing=south,fuel_level=0": { "model": "clay_oven_bottom_0_lit", "y": 180 },
+        "facing=west,fuel_level=0": { "model": "clay_oven_bottom_0_lit", "y": 270 },
+        "facing=east,fuel_level=0": { "model": "clay_oven_bottom_0_lit", "y": 90 },
+
+        "facing=north,fuel_level=1": { "model": "clay_oven_bottom_1_lit" },
+        "facing=south,fuel_level=1": { "model": "clay_oven_bottom_1_lit", "y": 180 },
+        "facing=west,fuel_level=1": { "model": "clay_oven_bottom_1_lit", "y": 270 },
+        "facing=east,fuel_level=1": { "model": "clay_oven_bottom_1_lit", "y": 90 },
+
+        "facing=north,fuel_level=2": { "model": "clay_oven_bottom_2_lit" },
+        "facing=south,fuel_level=2": { "model": "clay_oven_bottom_2_lit", "y": 180 },
+        "facing=west,fuel_level=2": { "model": "clay_oven_bottom_2_lit", "y": 270 },
+        "facing=east,fuel_level=2": { "model": "clay_oven_bottom_2_lit", "y": 90 },
+
+        "facing=north,fuel_level=3": { "model": "clay_oven_bottom_3_lit" },
+        "facing=south,fuel_level=3": { "model": "clay_oven_bottom_3_lit", "y": 180 },
+        "facing=west,fuel_level=3": { "model": "clay_oven_bottom_3_lit", "y": 270 },
+        "facing=east,fuel_level=3": { "model": "clay_oven_bottom_3_lit", "y": 90 },
+
+        "facing=north,fuel_level=4": { "model": "clay_oven_bottom_4_lit" },
+        "facing=south,fuel_level=4": { "model": "clay_oven_bottom_4_lit", "y": 180 },
+        "facing=west,fuel_level=4": { "model": "clay_oven_bottom_4_lit", "y": 270 },
+        "facing=east,fuel_level=4": { "model": "clay_oven_bottom_4_lit", "y": 90 }
+    }
+}

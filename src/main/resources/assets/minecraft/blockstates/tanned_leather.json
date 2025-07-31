@@ -1,0 +1,8 @@
+{
+  "variants": {
+    "facing=north": { "model": "tanned_leather" },
+    "facing=south": { "model": "tanned_leather", "y": 180 },
+    "facing=west": { "model": "tanned_leather", "y": 270 },
+    "facing=east": { "model": "tanned_leather", "y": 90 }
+  }
+}

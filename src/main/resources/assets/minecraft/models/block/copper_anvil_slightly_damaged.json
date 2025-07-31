@@ -1,0 +1,8 @@
+{
+    "parent": "block/anvil",
+    "textures": {
+        "particle": "blocks/copper_anvil_base",
+        "body": "blocks/copper_anvil_base",
+        "top": "blocks/copper_anvil_top_damaged_1"
+    }
+}

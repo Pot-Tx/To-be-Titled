@@ -1,0 +1,7 @@
+{
+    "parent": "block/pressure_plate_up_ritual",
+    "textures": {
+        "texture": "blocks/stone",
+        "ritual": "blocks/stone_ritual_off"
+    }
+}

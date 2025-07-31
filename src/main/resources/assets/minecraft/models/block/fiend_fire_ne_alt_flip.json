@@ -1,0 +1,7 @@
+{
+    "parent": "block/fire_ne_flip",
+    "textures": {
+        "particle": "blocks/fiend_fire_layer_1",
+        "fire": "blocks/fiend_fire_layer_1"
+    }
+}

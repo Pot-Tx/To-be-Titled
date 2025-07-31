@@ -1,0 +1,8 @@
+{
+    "parent": "block/crafting_table",
+    "textures": {
+        "all": "blocks/planks_jungle",
+        "side": "blocks/crafting_table_overlay",
+        "top": "blocks/crafting_table_top"
+    }
+}

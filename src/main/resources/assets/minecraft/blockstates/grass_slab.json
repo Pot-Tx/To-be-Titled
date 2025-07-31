@@ -1,0 +1,18 @@
+{
+    "variants": {
+        "half=bottom,snowy=false": [
+            { "model": "half_slab_grass_normal" },
+            { "model": "half_slab_grass_normal", "y": 90 },
+            { "model": "half_slab_grass_normal", "y": 180 },
+            { "model": "half_slab_grass_normal", "y": 270 }
+        ],
+        "half=top,snowy=false": [
+            { "model": "upper_slab_grass_normal" },
+            { "model": "upper_slab_grass_normal", "y": 90 },
+            { "model": "upper_slab_grass_normal", "y": 180 },
+            { "model": "upper_slab_grass_normal", "y": 270 }
+        ],
+        "half=bottom,snowy=true":  { "model": "half_slab_grass_snowed" },
+        "half=top,snowy=true":  { "model": "upper_slab_grass_snowed" }
+    }
+}

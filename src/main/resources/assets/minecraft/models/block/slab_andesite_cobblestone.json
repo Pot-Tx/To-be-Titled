@@ -1,0 +1,8 @@
+{
+    "parent": "block/half_slab",
+    "textures": {
+        "bottom": "blocks/cobblestone_andesite",
+        "top": "blocks/cobblestone_andesite",
+        "side": "blocks/cobblestone_andesite"
+    }
+}

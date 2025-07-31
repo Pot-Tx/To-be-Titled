@@ -1,0 +1,8 @@
+{
+    "variants": {
+        "facing=south": { "model": "andesite_anvil" },
+        "facing=west": { "model": "andesite_anvil", "y": 90 },
+        "facing=north": { "model": "andesite_anvil" },
+        "facing=east": { "model": "andesite_anvil", "y": 90 }
+    }
+}

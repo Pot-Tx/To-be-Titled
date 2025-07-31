@@ -1,0 +1,7 @@
+{
+    "parent": "block/ore",
+    "textures": {
+        "all": "blocks/stone_granite",
+        "overlay": "blocks/gold_ore_overlay"
+    }
+}

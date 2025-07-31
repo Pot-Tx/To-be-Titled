@@ -1,0 +1,8 @@
+{
+    "variants": {
+        "facing=south": { "model": "granite_anvil" },
+        "facing=west": { "model": "granite_anvil", "y": 90 },
+        "facing=north": { "model": "granite_anvil" },
+        "facing=east": { "model": "granite_anvil", "y": 90 }
+    }
+}

@@ -1,0 +1,6 @@
+{
+  "parent": "block/chimney",
+  "textures": {
+    "all": "blocks/hardened_clay"
+  }
+}

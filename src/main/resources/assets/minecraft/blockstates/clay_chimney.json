@@ -1,0 +1,9 @@
+{
+    "variants": {
+        "connection=down": { "model": "clay_chimney" },
+        "connection=north": { "model": "clay_chimney_side" },
+        "connection=south": { "model": "clay_chimney_side", "y": 180 },
+        "connection=west": { "model": "clay_chimney_side", "y": 270 },
+        "connection=east": { "model": "clay_chimney_side", "y": 90 }
+    }
+}

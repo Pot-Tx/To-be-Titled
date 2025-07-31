@@ -1,0 +1,8 @@
+{
+    "parent": "block/stone_anvil",
+    "textures": {
+        "top": "blocks/granite_anvil_top",
+        "side": "blocks/stone_granite_smooth",
+        "bottom": "blocks/stone_granite"
+    }
+}

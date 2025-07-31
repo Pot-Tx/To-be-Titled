@@ -1,0 +1,8 @@
+{
+    "variants": {
+        "facing=south": { "model": "smooth_stone_anvil" },
+        "facing=west": { "model": "smooth_stone_anvil", "y": 90 },
+        "facing=north": { "model": "smooth_stone_anvil" },
+        "facing=east": { "model": "smooth_stone_anvil", "y": 90 }
+    }
+}

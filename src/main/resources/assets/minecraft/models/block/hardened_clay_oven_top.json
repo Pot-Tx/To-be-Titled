@@ -1,0 +1,6 @@
+{
+  "parent": "block/oven_top",
+  "textures": {
+    "all": "blocks/hardened_clay"
+  }
+}

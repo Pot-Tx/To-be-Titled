@@ -1,0 +1,9 @@
+{
+    "variants": {
+        "facing=up": { "model": "extinguished_torch" },
+        "facing=east": { "model": "extinguished_torch_wall" },
+        "facing=south": { "model": "extinguished_torch_wall", "y": 90 },
+        "facing=west": { "model": "extinguished_torch_wall", "y": 180 },
+        "facing=north": { "model": "extinguished_torch_wall", "y": 270 }
+    }
+}

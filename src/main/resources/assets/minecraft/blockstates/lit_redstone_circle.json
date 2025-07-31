@@ -1,0 +1,12 @@
+{
+    "variants": {
+        "direction=0": { "model": "redstone_circle_n" },
+        "direction=1": { "model": "redstone_circle_ne" },
+        "direction=2": { "model": "redstone_circle_n", "y": 90 },
+        "direction=3": { "model": "redstone_circle_ne", "y": 90 },
+        "direction=4": { "model": "redstone_circle_n", "y": 180 },
+        "direction=5": { "model": "redstone_circle_ne", "y": 180 },
+        "direction=6": { "model": "redstone_circle_n", "y": 270 },
+        "direction=7": { "model": "redstone_circle_ne", "y": 270 }
+    }
+}

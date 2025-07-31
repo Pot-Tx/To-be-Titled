@@ -1,0 +1,7 @@
+{
+  "parent": "block/stripped_log",
+  "textures": {
+    "side": "blocks/stripped_acacia_log",
+    "end": "blocks/log_acacia_top"
+  }
+}

@@ -1,0 +1,8 @@
+{
+    "variants": {
+        "facing=north": { "model": "hardened_clay_oven_top" },
+        "facing=south": { "model": "hardened_clay_oven_top", "y": 180 },
+        "facing=west": { "model": "hardened_clay_oven_top", "y": 270 },
+        "facing=east": { "model": "hardened_clay_oven_top", "y": 90 }
+    }
+}

@@ -1,0 +1,17 @@
+{
+  "variants": {
+    "axis=y,connected=none":    { "model": "dark_oak_log_chopped_no" },
+    "axis=y,connected=negative":    { "model": "dark_oak_log_chopped_ne" },
+    "axis=y,connected=positive":    { "model": "dark_oak_log_chopped_po" },
+    "axis=y,connected=both":    { "model": "dark_oak_log_chopped_bo" },
+    "axis=z,connected=none":     { "model": "dark_oak_log_chopped_side_no" },
+    "axis=z,connected=negative":     { "model": "dark_oak_log_chopped_side_ne" },
+    "axis=z,connected=positive":     { "model": "dark_oak_log_chopped_side_po" },
+    "axis=z,connected=both":     { "model": "dark_oak_log_chopped_side_bo" },
+    "axis=x,connected=none":     { "model": "dark_oak_log_chopped_side_no", "y": 90 },
+    "axis=x,connected=negative":     { "model": "dark_oak_log_chopped_side_ne", "y": 90 },
+    "axis=x,connected=positive":     { "model": "dark_oak_log_chopped_side_po", "y": 90 },
+    "axis=x,connected=both":     { "model": "dark_oak_log_chopped_side_bo", "y": 90 },
+    "axis=none":   { "model": "dark_oak_bark_chopped" }
+  }
+}

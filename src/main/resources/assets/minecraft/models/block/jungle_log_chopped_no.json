@@ -1,0 +1,7 @@
+{
+  "parent": "block/chopped_log_no",
+  "textures": {
+    "side": "blocks/stripped_jungle_log",
+    "end": "blocks/log_jungle_top"
+  }
+}

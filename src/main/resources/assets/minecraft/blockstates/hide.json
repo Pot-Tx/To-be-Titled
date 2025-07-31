@@ -1,0 +1,8 @@
+{
+  "variants": {
+    "facing=north": { "model": "hide" },
+    "facing=south": { "model": "hide", "y": 180 },
+    "facing=west": { "model": "hide", "y": 270 },
+    "facing=east": { "model": "hide", "y": 90 }
+  }
+}

@@ -1,0 +1,10 @@
+{
+    "variants": {
+        "facing=up":  { "model": "unlit_redstone_torch" },
+        "facing=east":  { "model": "unlit_redstone_torch", "x": 90, "y": 90 },
+        "facing=south":  { "model": "unlit_redstone_torch", "x": 270 },
+        "facing=west":  { "model": "unlit_redstone_torch", "x": 270, "y": 90 },
+        "facing=north":  { "model": "unlit_redstone_torch", "x": 90 },
+        "facing=down":  { "model": "unlit_redstone_torch", "x": 180 }
+    }
+}

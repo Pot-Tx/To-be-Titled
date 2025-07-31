@@ -1,0 +1,47 @@
+{
+  "variants": {
+    "facing=north,fuel_level=0,has_rack=false": { "model": "campfire_0_lit" },
+    "facing=north,fuel_level=0,has_rack=true": { "model": "campfire_0_rack_lit" },
+    "facing=north,fuel_level=1,has_rack=false": { "model": "campfire_1_lit" },
+    "facing=north,fuel_level=1,has_rack=true": { "model": "campfire_1_rack_lit" },
+    "facing=north,fuel_level=2,has_rack=false": { "model": "campfire_2_lit" },
+    "facing=north,fuel_level=2,has_rack=true": { "model": "campfire_2_rack_lit" },
+    "facing=north,fuel_level=3,has_rack=false": { "model": "campfire_3_lit" },
+    "facing=north,fuel_level=3,has_rack=true": { "model": "campfire_3_rack_lit" },
+    "facing=north,fuel_level=4,has_rack=false": { "model": "campfire_4_lit" },
+    "facing=north,fuel_level=4,has_rack=true": { "model": "campfire_4_rack_lit" },
+
+    "facing=south,fuel_level=0,has_rack=false": { "model": "campfire_0_lit", "y": 180 },
+    "facing=south,fuel_level=0,has_rack=true": { "model": "campfire_0_rack_lit", "y": 180 },
+    "facing=south,fuel_level=1,has_rack=false": { "model": "campfire_1_lit", "y": 180 },
+    "facing=south,fuel_level=1,has_rack=true": { "model": "campfire_1_rack_lit", "y": 180 },
+    "facing=south,fuel_level=2,has_rack=false": { "model": "campfire_2_lit", "y": 180 },
+    "facing=south,fuel_level=2,has_rack=true": { "model": "campfire_2_rack_lit", "y": 180 },
+    "facing=south,fuel_level=3,has_rack=false": { "model": "campfire_3_lit", "y": 180 },
+    "facing=south,fuel_level=3,has_rack=true": { "model": "campfire_3_rack_lit", "y": 180 },
+    "facing=south,fuel_level=4,has_rack=false": { "model": "campfire_4_lit", "y": 180 },
+    "facing=south,fuel_level=4,has_rack=true": { "model": "campfire_4_rack_lit", "y": 180 },
+
+    "facing=west,fuel_level=0,has_rack=false": { "model": "campfire_0_lit", "y": 270 },
+    "facing=west,fuel_level=0,has_rack=true": { "model": "campfire_0_rack_lit", "y": 270 },
+    "facing=west,fuel_level=1,has_rack=false": { "model": "campfire_1_lit", "y": 270 },
+    "facing=west,fuel_level=1,has_rack=true": { "model": "campfire_1_rack_lit", "y": 270 },
+    "facing=west,fuel_level=2,has_rack=false": { "model": "campfire_2_lit", "y": 270 },
+    "facing=west,fuel_level=2,has_rack=true": { "model": "campfire_2_rack_lit", "y": 270 },
+    "facing=west,fuel_level=3,has_rack=false": { "model": "campfire_3_lit", "y": 270 },
+    "facing=west,fuel_level=3,has_rack=true": { "model": "campfire_3_rack_lit", "y": 270 },
+    "facing=west,fuel_level=4,has_rack=false": { "model": "campfire_4_lit", "y": 270 },
+    "facing=west,fuel_level=4,has_rack=true": { "model": "campfire_4_rack_lit", "y": 270 },
+
+    "facing=east,fuel_level=0,has_rack=false": { "model": "campfire_0_lit", "y": 90 },
+    "facing=east,fuel_level=0,has_rack=true": { "model": "campfire_0_rack_lit", "y": 90 },
+    "facing=east,fuel_level=1,has_rack=false": { "model": "campfire_1_lit", "y": 90 },
+    "facing=east,fuel_level=1,has_rack=true": { "model": "campfire_1_rack_lit", "y": 90 },
+    "facing=east,fuel_level=2,has_rack=false": { "model": "campfire_2_lit", "y": 90 },
+    "facing=east,fuel_level=2,has_rack=true": { "model": "campfire_2_rack_lit", "y": 90 },
+    "facing=east,fuel_level=3,has_rack=false": { "model": "campfire_3_lit", "y": 90 },
+    "facing=east,fuel_level=3,has_rack=true": { "model": "campfire_3_rack_lit", "y": 90 },
+    "facing=east,fuel_level=4,has_rack=false": { "model": "campfire_4_lit", "y": 90 },
+    "facing=east,fuel_level=4,has_rack=true": { "model": "campfire_4_rack_lit", "y": 90 }
+  }
+}

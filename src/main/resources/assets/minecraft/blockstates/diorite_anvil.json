@@ -1,0 +1,8 @@
+{
+    "variants": {
+        "facing=south": { "model": "diorite_anvil" },
+        "facing=west": { "model": "diorite_anvil", "y": 90 },
+        "facing=north": { "model": "diorite_anvil" },
+        "facing=east": { "model": "diorite_anvil", "y": 90 }
+    }
+}

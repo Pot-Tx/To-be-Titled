@@ -1,0 +1,9 @@
+{
+    "variants": {
+        "facing=up": { "model": "burning_torch" },
+        "facing=east": { "model": "burning_torch_wall" },
+        "facing=south": { "model": "burning_torch_wall", "y": 90 },
+        "facing=west": { "model": "burning_torch_wall", "y": 180 },
+        "facing=north": { "model": "burning_torch_wall", "y": 270 }
+    }
+}

@@ -1,0 +1,13 @@
+{
+    "textures": {
+        "particle": "#leather"
+    },
+    "elements": [
+        {   "from": [ 1, 0, 1 ],
+            "to": [ 15, 1, 15 ],
+            "faces": {
+                "up":  { "uv": [ 1,  1, 15, 15 ], "texture": "#leather"}
+            }
+        }
+    ]
+}

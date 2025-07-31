@@ -1,0 +1,8 @@
+{
+  "variants": {
+    "axis=y":    { "model": "jungle_log_stripped" },
+    "axis=z":     { "model": "jungle_log_stripped_side" },
+    "axis=x":     { "model": "jungle_log_stripped_side", "y": 90 },
+    "axis=none":   { "model": "jungle_bark_stripped" }
+  }
+}
